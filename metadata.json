@@ -1,0 +1,6 @@
+{
+  "name": "Privacy PDF Toolkit",
+  "description": "A 100% client-side PDF utility for compressing, merging, splitting, and OCR. No files ever leave your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
